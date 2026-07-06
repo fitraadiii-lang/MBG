@@ -1,0 +1,6 @@
+{
+  "name": "MBG (Manajemen Beraktifitas dan Gizi)",
+  "description": "Aplikasi pencatat riwayat gizi dan kesehatan dengan grafik pemantau perkembangan harian.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
